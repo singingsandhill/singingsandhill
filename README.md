@@ -74,7 +74,7 @@ Calendar-based scheduling service for sharing availability and coordinating meet
 - Supported simple date, place, and menu voting through a shared link
 - Improved SEO with structured metadata, sitemap, robots.txt, and crawler-friendly pages
 - Added internationalization(i18n) support by separating UI messages and removing hard-coded Korean text
-- Designed for lightweight deployment and GitHub Pages-friendly/static-friendly presentation
+- Deployed on a single GCP e2-micro with Docker Compose + nginx, using CI-built images and health-gated auto-rollback
 
 ### 42.195KM
 MSA-based running platform built with Spring Boot, Kafka, Redis, and Docker.  
